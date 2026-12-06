@@ -16,7 +16,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/chertitaziayoub-lang)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/ayoub-cherti-tazi-a55129397/)
-[![Email](https://img.shields.io/badge/Email-020617?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:YOUR_EMAIL@example.com)
+[![Email](https://img.shields.io/badge/Email-020617?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:chertitaziayoub@gmail.com)
 
 </div>
 
