@@ -89,7 +89,7 @@ Turning curiosity into experience.
 
 [![GitHub](https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/chertitaziayoub-lang)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/ayoub-cherti-tazi-a55129397/)
-[![Instagram](https://img.shields.io/badge/Instagram-020617?style=for-the-badge&logo=instagram&logoColor=38BDF8)](YOUR_INSTAGRAM_URL)
+[![Instagram](https://img.shields.io/badge/Instagram-020617?style=for-the-badge&logo=instagram&logoColor=38BDF8)](https://www.instagram.com/tazi__ayoub?jplx=MXI2NHEzOTdldnRybw%3D%3D&utm_source=qr)
 
 <br/>
 
